@@ -22,10 +22,8 @@ else:
 
 ## Output
 
-Input	Output
-4	EVEN
-7	ODD
-0	EVEN
--3	ODD
+Enter an integer: 4
+EVEN
 
 ## Result
+Thus, the program to check even or odd using if...else was executed successfully.
