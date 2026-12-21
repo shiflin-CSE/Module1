@@ -29,10 +29,8 @@ print("d:", d)
 '''
 ## Output
 
-a is False
-b is True
-c: 2
-d: 9
+<img width="207" height="158" alt="Screenshot 2026-12-21 223329" src="https://github.com/user-attachments/assets/a48cacaf-44b8-41f8-8d40-e2fd6a23e6ae" />
+
 
 ## Result
 Thus, the program using boolean expressions was executed successfully.
