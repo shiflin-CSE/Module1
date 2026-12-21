@@ -16,8 +16,8 @@ print(men_stepped_on_the_moon)
 '''
 ## Output
 
-Enter a value: 12
-12
+<img width="280" height="110" alt="Screenshot 2026-12-21 224227" src="https://github.com/user-attachments/assets/d0afcf9a-8c99-4ee4-8b0f-2b7f889bbe68" />
+
 
 ## Result
 
