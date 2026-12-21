@@ -22,8 +22,8 @@ else:
 '''
 ## Output
 
-Enter an integer: 4
-EVEN
+<img width="297" height="82" alt="Screenshot 2026-12-21 221647" src="https://github.com/user-attachments/assets/0d91c07b-c886-4498-bae6-71cbc536a905" />
+
 
 ## Result
 Thus, the program to check even or odd using if...else was executed successfully.
